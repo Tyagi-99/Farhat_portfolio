@@ -3,7 +3,7 @@ import highway from "@/assets/project-highway.webp";
 import rob from "@/assets/project-rob.webp";
 import power from "@/assets/project-power.webp";
 import township from "@/assets/project-township.webp";
-import profilePortrait from "@/assets/farhat-portrait.jpg.asset.json";
+import profilePortrait from "@/assets/farhat-portrait.jpg";
 import resumeAsset from "@/assets/resume.pdf.asset.json";
 
 export const profile = {
@@ -22,7 +22,7 @@ export const profile = {
   linkedinIsPlaceholder: false,
   philosophy:
     "Plan early. Monitor continuously. Act before risk becomes delay.",
-  portrait: profilePortrait.url,
+  portrait: profilePortrait,
   resume: resumeAsset.url,
 } as const;
 

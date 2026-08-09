@@ -40,9 +40,9 @@ export function Preloader() {
           defaults: { ease: "power3.out" },
           onComplete: () => setDone(true),
         });
-        tl.from("[data-intro-word]", { yPercent: 110, duration: 0.7 })
-          .from("[data-intro-dot]", { scale: 0, opacity: 0, duration: 0.4 }, "-=0.25")
-          .to(node, { yPercent: -100, duration: 0.9, ease: "power4.inOut" }, 2);
+        tl.from("[data-intro-word]", { yPercent: 110, duration: 0.5 })
+          .from("[data-intro-dot]", { scale: 0, opacity: 0, duration: 0.3 }, "-=0.15")
+          .to(node, { yPercent: -100, duration: 0.7, ease: "power4.inOut" }, 1);
       }, root);
     });
 

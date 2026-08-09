@@ -101,7 +101,7 @@ export function Hero() {
                       alt="Farhat Tyagi, Lead Project Planner"
                       width={384}
                       height={384}
-                      className="size-full object-cover"
+                      className="size-full object-cover brightness-[1.1] contrast-[1.05] saturate-[1.1]"
                       fetchPriority="high"
                       decoding="async"
                     />
