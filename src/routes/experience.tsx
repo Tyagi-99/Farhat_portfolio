@@ -11,7 +11,7 @@ import { socialImageMeta } from "@/lib/site";
 
 const title = "Career Experience — Farhat Tyagi | Rail, Highway & Power Projects";
 const description =
-  "Career timeline of Farhat Tyagi: Lead Project Planner on the Simandou rail programme, Assistant Manager at G R Infraprojects and Planning Engineer at Montecarlo Limited.";
+  "Career timeline of Farhat Tyagi: Planning Manager on the Simandou rail programme, Assistant Manager at G R Infraprojects and Planning Engineer at Montecarlo Limited.";
 
 export const Route = createFileRoute("/experience")({
   loader: async () => ({ origin: await getRequestOrigin() }),

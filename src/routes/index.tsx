@@ -17,7 +17,7 @@ import { getRequestOrigin } from "@/lib/origin.functions";
 import { socialImageMeta } from "@/lib/site";
 
 const title =
-  "Farhat Tyagi — Lead Project Planner | Project Controls & Infrastructure Planning";
+  "Farhat Tyagi — Planning Manager | Project Controls & Infrastructure Planning";
 const description =
   "Farhat Tyagi is a project planning and project controls professional with 10+ years across railways, highways, tunnels, bridges and power projects in India and West Africa. Primavera P6, EPC scheduling, PMO reporting.";
 
@@ -44,10 +44,10 @@ export const Route = createFileRoute("/")({
           mainEntity: {
             "@type": "Person",
             name: "Farhat Tyagi",
-            jobTitle: "Lead Project Planner",
+            jobTitle: "Planning Manager",
             worksFor: {
               "@type": "Organization",
-              name: "China Railway Construction Co., Ltd.",
+              name: "China Railway 18th Bureau Group Co., Ltd",
             },
             address: {
               "@type": "PostalAddress",

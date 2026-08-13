@@ -53,7 +53,7 @@ export function Hero() {
             <SplitText
               as="p"
               delay={120}
-              text="Planning complex infrastructure projects with precision, visibility and control."
+              text="Project Planning & control of complex infrastructure projects with precision, visibility and control."
               className="mt-8 max-w-2xl text-xl leading-snug sm:text-2xl lg:text-3xl"
             />
             <Reveal delay={200}>
@@ -98,7 +98,7 @@ export function Hero() {
                   <div className="size-full overflow-hidden rounded-full bg-surface">
                     <img
                       src={profile.portrait}
-                      alt="Farhat Tyagi, Lead Project Planner"
+                      alt="Farhat Tyagi, Planning Manager"
                       width={384}
                       height={384}
                       className="size-full object-cover brightness-[1.1] contrast-[1.05] saturate-[1.1]"

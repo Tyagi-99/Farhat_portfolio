@@ -16,7 +16,7 @@ export function socialImageMeta(origin: string) {
     { property: "og:image", content: url },
     { property: "og:image:width", content: "1200" },
     { property: "og:image:height", content: "630" },
-    { property: "og:image:alt", content: "Farhat Tyagi — Lead Project Planner" },
+    { property: "og:image:alt", content: "Farhat Tyagi — Planning Manager" },
     { name: "twitter:image", content: url },
   ];
 }

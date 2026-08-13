@@ -7,17 +7,18 @@ import profilePortrait from "@/assets/farhat-portrait.jpg";
 import resumeAsset from "@/assets/resume.pdf.asset.json";
 
 export const profile = {
-  name: "Farhat Tyagi",
-  roleLine: "Lead Project Planner | Project Controls | PMO Leadership",
+  name: "Er. Mohd Farhat",
+  roleLine: "Project Planning | Monitoring | Project Controls | PMO Leadership",
   positioning:
     "Project Controls & Infrastructure Planning Professional Delivering Clarity, Control and Predictability to Complex Projects.",
   intro:
-    "Project Management and Project Controls professional with 10+ years of experience delivering complex, large-scale infrastructure projects across railways, highways, tunnels, expressways, bridges, utilities, high-rise buildings, residential developments, mining infrastructure, thermal power plants and heavy civil structures. Currently Lead Project Planner on the Simandou Simfer Rail Spur Line in Guinea, West Africa, and open to global opportunities.",
+    "Project Management and Project Controls professional with 10+ years of experience delivering complex, large-scale infrastructure projects across railways, highways, tunnels, expressways, bridges, utilities, high-rise buildings, residential developments, mining infrastructure, thermal power plants and heavy civil structures. Currently Planning Manager on the Simandou Simfer Rail Spur Line in Guinea, West Africa, and open to global opportunities.",
   location: "Conakry Region, Guinea",
   availability: "Open to global opportunities",
   email: "farhattyagi@gmail.com",
   emailIsPlaceholder: false,
-  phone: "+91 9639450786 · +224 611009479",
+  whatsapp: "919639450786",
+  wechatId: "",
   linkedin: "https://www.linkedin.com/in/farhat-tyagi-b-tech-civil-mba-pm-55b32b9a",
   linkedinIsPlaceholder: false,
   philosophy:
@@ -29,7 +30,7 @@ export const profile = {
 export const credibility = [
   { value: "10+", unit: "Years", label: "Infrastructure experience" },
   { value: "2", unit: "Regions", label: "India and West Africa" },
-  { value: "Lead", unit: "Planner", label: "China Railway Construction Co., Ltd." },
+  { value: "Lead", unit: "Planner", label: "China Railway 18th Bureau Group Co., Ltd" },
   { value: "MBA", unit: "PM", label: "Project management" },
   { value: "P6", unit: "Core", label: "Planning and project controls" },
 ] as const;
@@ -104,9 +105,9 @@ export const caseStudies: CaseStudy[] = [
     name: "Simandou / Simfer Rail Spur Line Project",
     shortName: "Simandou / Simfer Rail Spur",
     location: "Guinea, West Africa",
-    organisation: "China Railway Construction Co., Ltd. — Simfer project coordination",
+    organisation: "China Railway 18th Bureau Group Co., Ltd — Simfer project coordination",
     type: "EPC heavy-haul rail infrastructure",
-    role: "Lead Project Planner",
+    role: "Planning Manager",
     image: railSpur,
     imageAlt:
       "Representative image of a heavy-haul railway spur under construction through West African terrain",
@@ -327,8 +328,8 @@ export const caseStudies: CaseStudy[] = [
 ];
 
 export const currentRole = {
-  company: "China Railway Construction Co., Ltd.",
-  title: "Lead Project Planner",
+  company: "China Railway 18th Bureau Group Co., Ltd",
+  title: "Planning Manager",
   period: "February 2023 – Present",
   location: "Conakry Region, Guinea",
   points: [
@@ -363,8 +364,8 @@ export type TimelineEntry = {
 export const timeline: TimelineEntry[] = [
   {
     period: "2023 – Present",
-    company: "China Railway Construction Co., Ltd.",
-    role: "Lead Project Planner",
+    company: "China Railway 18th Bureau Group Co., Ltd",
+    role: "Planning Manager",
     location: "Conakry Region, Guinea",
     project: "Simandou / Simfer Rail Spur Line Project",
     responsibilities: [

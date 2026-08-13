@@ -97,16 +97,12 @@ function ProjectPage() {
         <Reveal className="max-w-3xl">
           <h2 className="index-label">Project overview</h2>
           <p className="mt-5 text-lg leading-relaxed text-balance">{project.overview}</p>
-        </Reveal>
-
-        {project.environment ? (
-          <Reveal className="mt-10 max-w-3xl border-t border-border pt-8">
-            <h2 className="index-label">Environment</h2>
-            <p className="mt-5 leading-relaxed text-muted-foreground">
+          {project.environment ? (
+            <p className="mt-4 leading-relaxed text-muted-foreground">
               {project.environment}
             </p>
-          </Reveal>
-        ) : null}
+          ) : null}
+        </Reveal>
 
         <div className="mt-10">
           <Block title="Planning approach" items={project.planningApproach} />

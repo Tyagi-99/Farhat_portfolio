@@ -13,7 +13,6 @@ const links = [
   { to: "/expertise", label: "Expertise" },
   { to: "/experience", label: "Experience" },
   { to: "/projects", label: "Projects" },
-  { to: "/contact", label: "Contact" },
 ] as const;
 
 export function SiteHeader() {

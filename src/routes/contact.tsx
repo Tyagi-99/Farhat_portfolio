@@ -1,5 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { Download, Linkedin, Mail, MapPin } from "lucide-react";
+import { Download, Linkedin, Mail, MapPin, MessageCircle } from "lucide-react";
 
 import { ContactForm } from "@/components/site/contact-form";
 import { Reveal } from "@/components/site/reveal";
@@ -48,8 +48,9 @@ function ContactPage() {
           </p>
           <a
             href={`mailto:${profile.email}`}
-            className="mt-6 inline-flex min-h-12 items-center justify-center rounded-sm bg-primary px-6 text-sm font-medium text-primary-foreground transition-opacity hover:opacity-90"
+            className="mt-6 inline-flex min-h-12 items-center justify-center gap-2 rounded-sm border border-border px-6 text-sm font-medium transition-colors hover:bg-surface-2"
           >
+            <Mail className="size-4" aria-hidden="true" />
             Start a conversation
           </a>
         </Reveal>
@@ -64,13 +65,42 @@ function ContactPage() {
             href={profile.linkedin}
             target="_blank"
             rel="noreferrer noopener"
-            className="mt-6 inline-flex min-h-12 items-center justify-center rounded-sm border border-border px-6 text-sm font-medium transition-colors hover:bg-surface-2"
+            className="mt-6 inline-flex min-h-12 items-center justify-center gap-2 rounded-sm border border-border px-6 text-sm font-medium transition-colors hover:bg-surface-2"
           >
+            <Linkedin className="size-4" aria-hidden="true" />
             View LinkedIn profile
           </a>
         </Reveal>
 
-        <Reveal className="bg-surface p-8 sm:col-span-2" delay={200}>
+        <Reveal className="bg-surface p-8" delay={150}>
+          <MessageCircle className="size-5 text-primary" aria-hidden="true" />
+          <h2 className="mt-5 text-xl font-semibold">WhatsApp</h2>
+          <p className="mt-2 text-sm text-muted-foreground">
+            Quick messages and project discussions.
+          </p>
+          <a
+            href={`https://wa.me/${profile.whatsapp}`}
+            target="_blank"
+            rel="noreferrer noopener"
+            className="mt-6 inline-flex min-h-12 items-center justify-center gap-2 rounded-sm border border-border px-6 text-sm font-medium transition-colors hover:bg-surface-2"
+          >
+            <MessageCircle className="size-4" aria-hidden="true" />
+            Connect on WhatsApp
+          </a>
+        </Reveal>
+
+        <Reveal className="bg-surface p-8" delay={200}>
+          <MessageCircle className="size-5 text-primary" aria-hidden="true" />
+          <h2 className="mt-5 text-xl font-semibold">WeChat</h2>
+          <p className="mt-2 text-sm text-muted-foreground">
+            Connect for project coordination in China Railway network.
+          </p>
+          <p className="mt-6 inline-flex min-h-12 items-center justify-center gap-2 rounded-sm border border-border px-6 text-sm font-medium">
+            ID: {profile.wechatId || "Coming soon"}
+          </p>
+        </Reveal>
+
+        <Reveal className="bg-surface p-8" delay={250}>
           <Download className="size-5 text-primary" aria-hidden="true" />
           <h2 className="mt-5 text-xl font-semibold">Resume</h2>
           <p className="mt-2 text-sm text-muted-foreground">
